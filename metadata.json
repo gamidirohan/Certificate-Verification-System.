@@ -1,0 +1,7 @@
+{
+  "name": "ApplyBee AI - Certificate Verification",
+  "description": "A secure, verified credential verification system for ApplyBee AI internship certificates.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
